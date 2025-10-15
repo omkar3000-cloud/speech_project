@@ -1,0 +1,12 @@
+# core ASR + numeric libs
+vosk==0.3.44
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.6
+
+# convenience / UX
+tqdm>=4.65
+
+# language detection + evaluation
+langdetect>=1.0.9
+jiwer>=2.7.0
